@@ -1,0 +1,2 @@
+timestamp,avg_price_change_24h,avg_price_change_7d,total_volume_usd,gainers_count,losers_count,fear_greed_value,news_sentiment_avg,news_positive_count,news_negative_count,news_total_count,btc_price_change_24h,eth_price_change_24h
+2025-11-27T23:09:25.450719,-0.5836133333333334,4.016141645183559,137294322746,4,5,25,0.06933333333333333,20,17,50,0.0687,-0.89784
